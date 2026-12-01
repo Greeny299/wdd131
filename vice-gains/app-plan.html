@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Project plan for Vice Gains, a mobile-first workout split and personal record tracker.">
+    <title>Vice Gains | WDD 131 App Plan</title>
+    <link rel="stylesheet" href="styles/site-plan.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#overview" aria-label="Vice Gains project plan home">VICE <span>GAINS</span></a>
+      <p class="course-label">WDD 131 <span aria-hidden="true">/</span> FINAL PROJECT PLAN</p>
+    </header>
+
+    <main id="overview">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">PROJECT BLUEPRINT <span aria-hidden="true">·</span> 2026</p>
+        <h1 id="page-title">Vice <span>Gains</span></h1>
+        <p class="intro-copy">A workout tracker with the energy of a neon-soaked night in Vice City.</p>
+        <p class="path-preview"><span>PROJECT PATH</span><code>vice-gains/app-plan.html</code></p>
+      </section>
+
+      <section class="plan-section" aria-labelledby="identity-title">
+        <div class="section-heading">
+          <p class="section-index">01 <span>IDENTITY</span></p>
+          <h2 id="identity-title">Look &amp; feel</h2>
+        </div>
+        <div class="identity-grid">
+          <div class="palette-panel">
+            <h3>Color palette</h3>
+            <ul class="swatches" aria-label="Project color palette">
+              <li><span class="swatch swatch-night"></span><span>Night Drive<code>#111426</code></span></li>
+              <li><span class="swatch swatch-coral"></span><span>Sunset Coral<code>#FF6F78</code></span></li>
+              <li><span class="swatch swatch-cyan"></span><span>Electric Cyan<code>#58E2E6</code></span></li>
+              <li><span class="swatch swatch-gold"></span><span>Warm Gold<code>#FFD166</code></span></li>
+              <li><span class="swatch swatch-paper"></span><span>HUD White<code>#F5F6FA</code></span></li>
+            </ul>
+          </div>
+          <div class="type-panel">
+            <h3>Typography</h3>
+            <p class="type-display">Space Grotesk / Trebuchet MS</p>
+            <p class="type-note">Display headings and short labels: bold, geometric, high-impact, with a local fallback.</p>
+            <p class="type-body">system-ui, sans-serif</p>
+            <p class="type-note">Body copy and controls: familiar, readable, and available without a font download.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="plan-section" aria-labelledby="purpose-title">
+        <div class="section-heading">
+          <p class="section-index">02 <span>FOUNDATION</span></p>
+          <h2 id="purpose-title">Purpose &amp; audience</h2>
+        </div>
+        <div class="two-column">
+          <article class="text-block">
+            <h3>Purpose</h3>
+            <p>Vice Gains helps lifters track weekly workout splits, log sets and weights, and monitor personal records. An engaging GTA-inspired stat-progression HUD turns consistent training into visible growth across strength, stamina, and muscle mass.</p>
+          </article>
+          <article class="text-block">
+            <h3>Audience</h3>
+            <p>It is designed for gym-goers, students, and gamers who want a fast, mobile-friendly lifting tracker. RPG-style visual feedback makes workout progress easy to scan and satisfying to revisit.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="plan-section" aria-labelledby="dynamic-title">
+        <div class="section-heading">
+          <p class="section-index">03 <span>INTERACTION</span></p>
+          <h2 id="dynamic-title">Dynamic elements</h2>
+        </div>
+        <p class="section-lede">The workout screen will respond to each lift, set, and new record. JavaScript turns the exercise data into filterable cards and a live character-style progression HUD.</p>
+        <dl class="feature-list">
+          <div>
+            <dt>Data structures</dt>
+            <dd>An array of exercise objects stores <code>id</code>, <code>name</code>, <code>muscleGroup</code>, <code>splitDay</code>, <code>targetSets</code>, <code>targetReps</code>, <code>prWeight</code>, <code>completed</code>, and <code>statType</code> for each movement.</dd>
+          </div>
+          <div>
+            <dt>Array methods</dt>
+            <dd><code>.filter()</code> selects workouts by split day or muscle group; <code>.map()</code> renders exercise cards into the DOM; <code>.reduce()</code> calculates total volume lifted and the values used for stat bar percentages.</dd>
+          </div>
+          <div>
+            <dt>Modular functions</dt>
+            <dd><code>renderWorkouts()</code>, <code>filterBySplit()</code>, <code>toggleExerciseComplete()</code>, <code>updatePrRecord()</code>, and <code>updateStatBars()</code> each handle one part of the application workflow.</dd>
+          </div>
+          <div>
+            <dt>DOM &amp; events</dt>
+            <dd>JavaScript selects the workout container, filter tabs, completion controls, PR buttons, and form. <code>click</code> listeners handle split filters, completion toggles, and +PR actions; a <code>submit</code> listener validates custom exercise and PR entries, then updates the rendered DOM.</dd>
+          </div>
+          <div>
+            <dt>Conditional branching</dt>
+            <dd><code>if/else</code> logic compares a logged weight with the current <code>prWeight</code>: a heavier lift updates the record, displays a "NEW PR!" badge, and adds a bonus stat boost. When a daily split reaches 100% completion, a conditional message celebrates the finished workout.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="plan-section" aria-labelledby="logic-title">
+        <div class="section-heading">
+          <p class="section-index">04 <span>COMPUTATIONAL THINKING</span></p>
+          <h2 id="logic-title">From input to progress</h2>
+        </div>
+        <pre class="pseudocode"><code>INITIALIZE exercises as an array of exercise objects
+SET activeSplit to the default split day
+RENDER the exercises for activeSplit
+UPDATE stat bars from the current exercise data
+
+WHEN a split filter is clicked:
+  SET activeSplit to the selected split day
+  FILTER exercises where splitDay matches activeSplit
+  RENDER the matching exercise cards
+
+WHEN an exercise is marked complete:
+  TOGGLE its completed value
+  IF the daily split is fully complete:
+    SHOW the split-complete message
+  ELSE:
+    SHOW the current completion progress
+  RECALCULATE total volume and stat percentages
+  UPDATE the exercise cards and HUD bars
+
+WHEN a PR weight is submitted:
+  IF submitted weight is greater than exercise.prWeight:
+    SAVE submitted weight as the new PR
+    SHOW the NEW PR badge and apply a bonus stat boost
+  ELSE:
+    KEEP the current PR and show a useful status message
+  RECALCULATE total volume and stat percentages
+  UPDATE the exercise cards and HUD bars</code></pre>
+      </section>
+
+      <section class="plan-section" aria-labelledby="wireframe-title">
+        <div class="section-heading">
+          <p class="section-index">05 <span>LAYOUT STUDIES</span></p>
+          <h2 id="wireframe-title">Wireframes</h2>
+        </div>
+        <p class="section-lede">Both layouts prioritize the live stat HUD, quick split switching, and clear exercise actions. The mobile view stacks these elements for one-handed use; desktop uses the extra width for a persistent HUD and exercise workspace.</p>
+        <div class="wireframe-grid">
+          <figure class="wireframe">
+            <div class="wireframe-image">
+              <img src="images/wireframe-mobile.svg" alt="Mobile wireframe showing a Vice Gains header, three stacked stat bars, horizontally arranged workout split filters, an exercise card with sets and reps, and a PR weight entry control.">
+            </div>
+            <figcaption><span>01 / MOBILE</span>Single-column workout flow</figcaption>
+          </figure>
+          <figure class="wireframe">
+            <div class="wireframe-image">
+              <img src="images/wireframe-desktop.svg" alt="Desktop wireframe showing a Vice Gains header, three horizontal stat bars, a vertical split filter rail, a wide exercise card list, and a PR update control beside each exercise.">
+            </div>
+            <figcaption><span>02 / DESKTOP</span>Wide dashboard workspace</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>VICE GAINS <span aria-hidden="true">/</span> WDD 131 FINAL PROJECT</p>
+      <p>TRAIN SMART. LEVEL UP.</p>
+    </footer>
+  </body>
+</html>

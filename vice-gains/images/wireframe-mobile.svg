@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 760" role="img" aria-labelledby="title description">
+  <title id="title">Vice Gains mobile workout wireframe</title>
+  <desc id="description">A narrow mobile screen layout with a header, character stat bars, workout split filters, an exercise card, completion toggle, and PR input.</desc>
+  <rect width="360" height="760" rx="24" fill="#111426"/>
+  <rect x="14" y="14" width="332" height="42" rx="5" fill="#242a43" stroke="#58e2e6"/>
+  <text x="28" y="41" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="17" font-weight="700">VICE GAINS</text>
+  <text x="272" y="40" fill="#ffd166" font-family="Arial, sans-serif" font-size="10">PROFILE</text>
+  <text x="18" y="83" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="13" font-weight="700">PLAYER STATS</text>
+  <text x="18" y="108" fill="#c1c6d6" font-family="Arial, sans-serif" font-size="10">STRENGTH</text>
+  <rect x="98" y="97" width="230" height="13" rx="3" fill="#242a43" stroke="#444b68"/>
+  <rect x="100" y="99" width="163" height="9" rx="2" fill="#ff6f78"/>
+  <text x="18" y="135" fill="#c1c6d6" font-family="Arial, sans-serif" font-size="10">STAMINA</text>
+  <rect x="98" y="124" width="230" height="13" rx="3" fill="#242a43" stroke="#444b68"/>
+  <rect x="100" y="126" width="190" height="9" rx="2" fill="#58e2e6"/>
+  <text x="18" y="162" fill="#c1c6d6" font-family="Arial, sans-serif" font-size="10">MUSCLE</text>
+  <rect x="98" y="151" width="230" height="13" rx="3" fill="#242a43" stroke="#444b68"/>
+  <rect x="100" y="153" width="135" height="9" rx="2" fill="#ffd166"/>
+  <text x="18" y="198" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="13" font-weight="700">WEEKLY SPLIT</text>
+  <rect x="16" y="211" width="76" height="30" rx="4" fill="#ff6f78"/>
+  <rect x="100" y="211" width="76" height="30" rx="4" fill="#242a43" stroke="#444b68"/>
+  <rect x="184" y="211" width="76" height="30" rx="4" fill="#242a43" stroke="#444b68"/>
+  <rect x="268" y="211" width="76" height="30" rx="4" fill="#242a43" stroke="#444b68"/>
+  <text x="33" y="231" fill="#111426" font-family="Arial, sans-serif" font-size="10" font-weight="700">PUSH</text>
+  <text x="119" y="231" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="10">PULL</text>
+  <text x="206" y="231" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="10">LEGS</text>
+  <text x="287" y="231" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="10">REST</text>
+  <text x="18" y="276" fill="#c1c6d6" font-family="Arial, sans-serif" font-size="10">PUSH DAY / 2 OF 4 COMPLETE</text>
+  <rect x="16" y="291" width="328" height="230" rx="6" fill="#1b2036" stroke="#444b68"/>
+  <text x="32" y="321" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="17" font-weight="700">Barbell Bench Press</text>
+  <text x="32" y="344" fill="#c1c6d6" font-family="Arial, sans-serif" font-size="11">CHEST  /  4 SETS  /  8 REPS</text>
+  <rect x="32" y="363" width="296" height="1" fill="#444b68"/>
+  <text x="32" y="390" fill="#ffd166" font-family="Arial, sans-serif" font-size="11">CURRENT PR</text>
+  <text x="32" y="416" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="19" font-weight="700">185 lb</text>
+  <rect x="224" y="376" width="104" height="34" rx="4" fill="#242a43" stroke="#58e2e6"/>
+  <text x="247" y="398" fill="#58e2e6" font-family="Arial, sans-serif" font-size="12" font-weight="700">+ LOG PR</text>
+  <text x="32" y="450" fill="#c1c6d6" font-family="Arial, sans-serif" font-size="10">LAST SESSION: 4 × 8 AT 165 LB</text>
+  <rect x="32" y="468" width="20" height="20" rx="3" fill="#58e2e6"/>
+  <path d="m37 478 4 4 7-9" fill="none" stroke="#111426" stroke-width="2"/>
+  <text x="62" y="483" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="12">MARK EXERCISE COMPLETE</text>
+  <text x="18" y="561" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="13" font-weight="700">LOG A PERSONAL RECORD</text>
+  <rect x="16" y="575" width="208" height="46" rx="4" fill="#1b2036" stroke="#444b68"/>
+  <text x="32" y="603" fill="#c1c6d6" font-family="Arial, sans-serif" font-size="12">WEIGHT IN LB</text>
+  <rect x="234" y="575" width="110" height="46" rx="4" fill="#ff6f78"/>
+  <text x="260" y="603" fill="#111426" font-family="Arial, sans-serif" font-size="12" font-weight="700">SAVE PR</text>
+  <text x="18" y="658" fill="#c1c6d6" font-family="Arial, sans-serif" font-size="10">VOLUME TODAY</text>
+  <text x="18" y="688" fill="#58e2e6" font-family="Arial, sans-serif" font-size="21" font-weight="700">8,240 LB</text>
+  <text x="18" y="730" fill="#c1c6d6" font-family="Arial, sans-serif" font-size="9">TRAIN SMART. LEVEL UP.</text>
+</svg>
